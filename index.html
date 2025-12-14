@@ -1,0 +1,209 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <title>Fire-Belly Grill</title>
+
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+
+ 
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Noto+Sans">
+  <link rel="stylesheet" href="https://www.w3schools.com/w3css/4/w3.css">
+  <link rel="stylesheet" href="css/my-styles.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+</head>
+
+<body>
+
+
+<header>
+  <nav class="navbar">
+    <div class="nav-container">
+      <a href="#home" class="logo">
+        <img src="assets/FB-Loho.png" alt="Fire-Belly Grill Logo">
+      </a>
+
+      <ul class="nav-links">
+        <li><a href="#about">About</a></li>
+        <li><a href="#menu">Menu</a></li>
+        <li><a href="#reservations">Reservations</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </div>
+  </nav>
+</header>
+
+
+<section id="about" class="w3-container w3-padding-25">
+  <h2>Who Are We?</h2>
+  <p class="about-text">
+    Fire-Belly Grill is a family-owned BBQ restaurant dedicated to bold flavors,
+    slow-smoked meats, and all-natural, cruelty-free ingredients. We believe in
+    generous portions, honest cooking, and meals that bring people together.
+  </p>
+</section>
+
+
+<section id="menu" class="w3-container w3-padding-32">
+  <h2>Our Menu</h2>
+
+  <h3>Meals</h3>
+
+  <div class="w3-row-padding">
+    <article class="w3-col s12 m4">
+    <img src="assets/Brisket.png" alt="Smoked Brisket">
+      <h4>Smoked Brisket</h4>
+      <p>Slow-smoked for 14 hours, pepper bark, tender cut</p>
+    </article>
+
+    <article class="w3-col s12 m4">
+        <img src="assets/Ribs.png" alt="Glazed Ribs">
+      <h4>Fire-Glazed Ribs</h4>
+      <p>House rub, fall-off-the-bone pork ribs</p>
+    </article>
+
+    <article class="w3-col s12 m4">
+        <img src="assets/Veggie.png" alt="Veggie Plate">
+      <h4>Charred Veggie Plate</h4>
+      <p>Seasonal vegetables, flame-kissed & herb finished</p>
+    </article>
+  </div>
+</section>
+
+<section id="menu" class="w3-container w3-padding-32">
+
+  <h3>Entrees</h3>
+
+<div class="w3-row-padding">
+    <article class="w3-col s12 m4">
+        <img src="assets/Pork_Sandwich.png" alt="Pulled Pork Sandwich">
+      <h4>Pulled Pork Sandwich</h4>
+      <p>Smoked Pork that comes right off the bone placed inbetweek 2 potato buns, topped with coleslaw.</p>
+    </article>
+
+    <article class="w3-col s12 m4">
+        <img src="assets/Smoked-Chicken.png" alt="Smoked Chicken">
+      <h4>Fire-Glazed Ribs</h4>
+      <p>House rub, fall-off-the-bone pork ribs</p>
+    </article>
+
+    <article class="w3-col s12 m4">
+        <img src="assets/macandcheese.png" alt="Mac and cheese">
+      <h4>Bacon Mac and Cheese/h4>
+      <p>A classic side with a meaty kick. Creamy and salty at the same time.</p>
+    </article>
+  </div>
+
+
+</section>
+
+
+<section id="menu" class="w3-container w3-padding-32">
+
+  <h3>Beverages</h3>
+
+<div class="w3-row-padding">
+    <article class="w3-col s12 m4">
+        <img src="assets/Lemonade.png" alt="Lemonade">
+      <h4>Southern Lemonade</h4>
+      <p>Sweet and Sour Housemade lemonade. Perfectly refreshing on any occasion.</p>
+    </article>
+
+    <article class="w3-col s12 m4">
+        <img src="assets/icedtea.png" alt="Iced Tea">
+      <h4>Iced Tea</h4>
+      <p>Tea as sweet as yourself. Itll be sure to make you smile.</p>
+    </article>
+
+    <article class="w3-col s12 m4">
+        <img src="assets/arnold.png" alt="Arnold Palmer">
+      <h4>Arnold Palmer</h4>
+      <p>Best of both worlds. Both sweet tea and lemonade mixed together.</p>
+    </article>
+  </div>
+
+
+</section>
+
+
+<section id="reservations" class="w3-container w3-padding-64">
+  <h2>Reservations</h2>
+  
+  <form action="#" method="post">
+
+   
+    <label for="name">Full Name:</label><br>
+    <input type="text" id="name" name="name" required><br><br>
+
+   
+    <label for="email">Email Address:</label><br>
+    <input type="email" id="email" name="email" required><br><br>
+
+
+    <label for="phone">Phone Number:</label><br>
+    <input type="tel" id="phone" name="phone" required><br><br>
+
+   
+    <label for="date">Reservation Date:</label><br>
+    <input type="date" id="date" name="date" required><br><br>
+
+
+    <label for="time">Reservation Time:</label><br>
+    <input type="time" id="time" name="time" required><br><br>
+
+   
+    <label for="guests">Number of Guests:</label><br>
+    <input type="number" id="guests" name="guests" min="1" max="20" required><br><br>
+
+    
+    <label for="seating">Seating Preference:</label><br>
+    <select id="seating" name="seating">
+      <option value="indoor">Indoor</option>
+      <option value="outdoor">Outdoor</option>
+      <option value="no-preference">No Preference</option>
+    </select><br><br>
+
+ 
+    <label for="requests">Special Requests:</label><br>
+    <textarea id="requests" name="requests" rows="4" cols="40"></textarea><br><br>
+
+    
+    <button type="submit">Reserve Table</button>
+</form>
+  
+</section>
+
+
+<section id="contact" class="w3-container w3-padding-64">
+  <h2>Contact Us</h2>
+
+  <form class="contact-form" action="#" method="post">
+    
+    <div class="w3-row-padding">
+      <div class="w3-col s12 m6">
+        <label for="name">Name</label>
+        <input class="w3-input w3-border" type="text" id="name" name="name" required>
+      </div>
+
+      <div class="w3-col s12 m6">
+        <label for="email">Email</label>
+        <input class="w3-input w3-border" type="email" id="email" name="email" required>
+      </div>
+    </div>
+
+    <label for="message" style="margin-top:16px; display:block;">Message</label>
+    <textarea class="w3-input w3-border" id="message" name="message" rows="5" required></textarea>
+
+    <button class="w3-button w3-margin-top submit-btn" type="submit">
+      Send Message
+    </button>
+
+  </form>
+</section>
+
+
+<footer>
+  <p>&copy; 2025 Fire-Belly Grill</p>
+</footer>
+
+</body>
+</html>
